@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Sapori della Ciociaria - CSS Avanzato 1</title>
+    <!-- Collegamento aggiornato al tuo file con la S maiuscola -->
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+    <!-- Barra di navigazione -->
+    <nav class="navbar">
+        <div class="nav-logo">CiociariaFood 🍽️</div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="contatti.html">Contatti</a>
+        </div>
+    </nav>
+
+    <!-- Sezione principale del sito con tag <main> -->
+    <main class="main-content">
+        
+        <!-- TAG SEMANTICO <header>: Sistemato con Flexbox via CSS -->
+        <header class="main-header">
+            <div class="header-badge">Tradizione e Territorio</div>
+            <h1>Sapori della Ciociaria: Tradizione in Cucina</h1>
+            <p class="subtitle">I nostri piatti tipici d'eccellenza</p>
+        </header>
+
+        <!-- Sezione degli articoli (<section>): Gestita in Flexbox -->
+        <section class="articles-container">
+
+            <!-- CARD 1: Calascioni Ciociari -->
+            <article class="food-card">
+                <h2>Calascioni Ciociari</h2>
+                <div class="card-image-wrapper">
+                    <img src="Media/calascioni.jpeg" alt="Calascioni Ciociari">
+                </div>
+                <div class="card-body">
+                    <span>Saporiti e dorati rustici della tradizione del frusinate. Una sfoglia sottile all'uovo che racchiude un ricco e goloso ripieno di pecorino romano, formaggi grattugiati e salsiccia secca di maiale.</span>
+                    <a href="https://blog.giallozafferano.it/nocemoscata/calascioni-ciociari/" target="_blank">Visualizza ricetta su GialloZafferano</a>
+                </div>
+            </article>
+
+            <!-- CARD 2: Trippa alla Ciociaria -->
+            <article class="food-card">
+                <h2>Trippa alla Ciociara</h2>
+                <div class="card-image-wrapper">
+                    <img src="Media/trippa.jpg" alt="Trippa alla Ciociara">
+                </div>
+                <div class="card-body">
+                    <span>Un secondo piatto dal gusto verace e intenso, tipico della cultura contadina laziale. Cotta lentamente con passata di pomodoro, aromi freschi e rigorosamente completata da una generosa spolverata di pecorino locale.</span>
+                    <a href="https://blog.giallozafferano.it/cuochinprogress/trippa-alla-ciociara/" target="_blank">Visualizza ricetta su GialloZafferano</a>
+                </div>
+            </article>
+
+            <!-- CARD 3: Pigna Ciociara -->
+            <article class="food-card">
+                <h2>Pigna Ciociara</h2>
+                <div class="card-image-wrapper">
+                    <img src="Media/pigna.jpg" alt="Pigna Ciociara">
+                </div>
+                <div class="card-body">
+                    <span>Il dolce lievitato pasquale simbolo del basso Lazio. Ricco di aromi naturali come buccia d'arancia, limone, cannella e liquori (come anice o Strega), decorato in superficie con una caratteristica glassa di zucchero e codette colorate.</span>
+                    <a href="https://blog.giallozafferano.it/inventaricette/pigna-ciociara/" target="_blank">Visualizza ricetta su GialloZafferano</a>
+                </div>
+            </article>
+
+        </section>
+    </main>
+
+    <!-- Footer: Sistemato in Flexbox -->
+    <footer class="main-footer">
+        <div class="footer-info">© 2026 - Food Blog Sapori della Ciociaria.</div>
+        <div class="footer-credits">Sviluppato per l'esercizio di CSS Avanzato 1. Ricette collegate a GialloZafferano.</div>
+    </footer>
+
+</body>
+</html>
